@@ -1,0 +1,6 @@
+{
+  "name": "FlipStore",
+  "description": "Responsive Indian electronics, fashion, mobiles, and home appliances shopping storefront with live search, category filtering, quick view, and slide-over cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
